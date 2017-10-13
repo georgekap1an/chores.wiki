@@ -1,6 +1,8 @@
 # Manage Your Chore List
 When you launch Chores for the first time, you'll see the main window:
 
+![welcome screen](screenshots/welcome.png)
+
 Click the + icon to add your first chore.  A form will pop up to enter the details:
 
 Enter the name of the chore, the frequency in days, and the first due date for the chore.  Then click the "Save" button.
