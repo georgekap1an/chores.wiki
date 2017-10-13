@@ -5,9 +5,13 @@ When you launch Chores for the first time, you'll see the main window:
 
 Click the + icon to add your first chore.  A form will pop up to enter the details:
 
+![enter chore details](screenshots/dialog.png)
+
 Enter the name of the chore, the frequency in days, and the first due date for the chore.  Then click the "Save" button.
 
 You should now be able to see your chore in the list.  You can continue adding as many chores as needed, just be sure to give each chore a unique name.  The chores in the list will be sorted by due date, so the most urgent items are visible on top.
+
+![list](screenshots/main.png)
 
 If you need to delete or change the details for an existing chore, select the chore from the list, right-click, and choose "Edit" or "Delete" from the menu.
 
@@ -22,6 +26,8 @@ Similarly, you may need to adjust frequencies.  To continue the previous example
 
 # Find a Chore
 If your list grows long, it may become cumbersome to scroll through the list to find the appropriate chore.  If that's the case, you can always search for a specific chore by clicking the search icon at the top of the window.
+
+![find](screenshots/search.png)
 
 # Undo Support
 If you make a change to the list by accident, simply click the undo button at the top of the window.
